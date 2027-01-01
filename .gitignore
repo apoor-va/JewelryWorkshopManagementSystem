@@ -1,0 +1,19 @@
+﻿# Compiled Java files
+build/
+*.class
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Eclipse settings
+.settings/
+.classpath
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
